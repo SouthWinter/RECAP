@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+tmp/
+release/
+
+# Model and dataset artifacts
+data/
+models/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+
+# Experiment outputs
+runs/
+results/
+outputs/
+*.log
+.tmp_*
+
+# LaTeX build intermediates
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+
+# Paper submission files kept locally
+arxiv_submission/
+recap_anonymous_artifact.zip
+problem.md
+scripts/build_arxiv_source.py
+scripts/fix_main_figure_punctuation.py
+scripts/fix_main_figure_typos.py
+
+# Editors and OS
+.idea/
+.vscode/
+.agents/
+.DS_Store
+Thumbs.db

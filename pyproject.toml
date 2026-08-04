@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recap-vlm"
+version = "0.1.0"
+description = "Training-free relation evidence calibration for spatial relation hallucination detection"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pillow>=9.5",
+  "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+data = [
+  "datasets>=2.18",
+  "gdown>=5.2",
+  "huggingface-hub>=0.23",
+]
+models = [
+  "accelerate>=0.26",
+  "qwen-vl-utils>=0.0.8",
+  "sentencepiece>=0.2",
+  "torch>=2.1",
+  "transformers>=4.51",
+]
+dev = [
+  "pytest>=8",
+]
+all = [
+  "accelerate>=0.26",
+  "datasets>=2.18",
+  "gdown>=5.2",
+  "huggingface-hub>=0.23",
+  "pytest>=8",
+  "qwen-vl-utils>=0.0.8",
+  "sentencepiece>=0.2",
+  "torch>=2.1",
+  "transformers>=4.51",
+]
+
+[project.scripts]
+recap = "recap.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["recap*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
